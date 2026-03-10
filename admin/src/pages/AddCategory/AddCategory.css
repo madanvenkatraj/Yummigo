@@ -1,0 +1,131 @@
+.add-category {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.add-category form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-category .flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-category p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.add-category input,
+.add-category textarea,
+.add-category select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.add-category input:focus,
+.add-category textarea:focus,
+.add-category select:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.1);
+}
+
+.add-category textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.add-img-upload {
+  text-align: center;
+  padding: 20px;
+  border: 2px dashed #ddd;
+  border-radius: 12px;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.add-img-upload:hover {
+  border-color: #4CAF50;
+  background-color: #f0f8f0;
+}
+
+.add-img-upload img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.add-img-upload img:hover {
+  transform: scale(1.05);
+}
+
+.add-category-name input {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.add-category-description textarea {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.add-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.add-btn:hover:not(:disabled) {
+  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.add-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.add-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .add-category {
+    padding: 15px;
+  }
+  
+  .add-category input,
+  .add-category textarea,
+  .add-category select {
+    padding: 10px;
+    font-size: 16px; /* Better for mobile */
+  }
+  
+  .add-btn {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}

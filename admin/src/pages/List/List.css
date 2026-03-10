@@ -1,0 +1,181 @@
+.list-table-format{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr 1.5fr;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border: 1px solid #cacaca;
+    font-size: 13px;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.list-table-format.title{
+    background-color: #f9f9f9;
+    font-weight: bold;
+    border-bottom: 2px solid #007bff;
+}
+
+/* Food Image */
+.food-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.food-image img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Food Name */
+.food-name p {
+    margin: 0 0 5px 0;
+    font-weight: 600;
+    color: #333;
+}
+
+.food-name small {
+    color: #666;
+    font-size: 11px;
+}
+
+/* Price Section */
+.price-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.price-display {
+    text-align: center;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.price-display:hover {
+    background-color: #f8f9fa;
+}
+
+.price-display p {
+    margin: 0;
+    font-weight: 600;
+    color: #28a745;
+    font-size: 14px;
+}
+
+.price-edit input {
+    width: 80px;
+    padding: 5px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.price-edit small {
+    font-size: 10px;
+    color: #666;
+    display: block;
+    margin-top: 2px;
+}
+
+/* Stock Status */
+.stock-status select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Availability Status */
+.availability-status {
+    text-align: center;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+.action-btn {
+    transition: all 0.2s;
+}
+
+.action-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.action-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width:1000px) {
+    .list-table-format{
+        grid-template-columns: 1fr 2fr 1fr 1fr 1fr;
+        gap: 10px;
+        padding: 10px;
+        font-size: 12px;
+    }
+    
+    .food-name small {
+        display: none;
+    }
+    
+    .price-edit input {
+        width: 60px;
+        font-size: 11px;
+    }
+    
+    .stock-status select {
+        padding: 5px;
+        font-size: 11px;
+    }
+    
+    .action-btn {
+        padding: 6px 8px !important;
+        font-size: 11px !important;
+    }
+}
+
+@media (max-width:600px) {
+    .list-table-format{
+        grid-template-columns: 1fr 2fr 1fr;
+        gap: 8px;
+        padding: 8px;
+        font-size: 11px;
+    }
+    
+    .list-table-format.title{
+        display: none;
+    }
+    
+    .food-image img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .price-section,
+    .stock-status,
+    .availability-status {
+        display: none;
+    }
+    
+    .actions {
+        flex-direction: row;
+        gap: 3px;
+    }
+}

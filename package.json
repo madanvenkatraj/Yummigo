@@ -1,0 +1,24 @@
+{
+  "name": "food-delivery-app",
+  "version": "1.0.0",
+  "description": "Food Delivery Application with React Frontend and Spring Boot Backend",
+  "scripts": {
+    "test:api": "node test_apis.js",
+    "start:backend": "cd backend/backend && mvn spring-boot:run",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:admin": "cd admin && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../admin && npm install"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "mysql2": "^3.14.3"
+  },
+  "keywords": [
+    "food-delivery",
+    "react",
+    "spring-boot",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT"
+}
